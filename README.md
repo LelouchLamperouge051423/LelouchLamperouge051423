@@ -1,6 +1,6 @@
 # MD Tahmid Raiyan
 
-### Computer Science Student | Aspiring Data Analyst | AI & Machine Learning Enthusiast
+### Computer Science Student | AI & Machine Learning Enthusiast
 
 I'm a Computer Science student interested in data analytics, machine learning, and intelligent software systems.
 
